@@ -1,6 +1,6 @@
 # 화면별로 목표를 설정 / 주차별로 화면을 구성 😎
 
-## 1주차 목표 👍
+## [1주차 목표](https://github.com/boostcamp-2020/IssueTracker-30/projects/1) 👍
 - 개발 환경 설정
 - 로그인 화면
 - 이슈목록 화면
