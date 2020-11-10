@@ -1,0 +1,16 @@
+### 😎 그라운드 룰 😎
+- [Group 30 Ground Rule](https://github.com/boostcamp-2020/IssueTracker-30/wiki/Group-30---Ground-Rules)
+
+### 🧱 Milestones 🧱
+- [주차별 마일스톤](https://github.com/boostcamp-2020/IssueTracker-30/wiki/Milestones)
+
+### 📢 그룹회고 📢
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
+- [2주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
+
+### 🎤 스크럼 현황 🎤
+- [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-30/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%98%84%ED%99%A9)
+
+### 🛠 피어세션 🛠
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+- [2주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
