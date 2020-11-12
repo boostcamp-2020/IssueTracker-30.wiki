@@ -17,5 +17,5 @@
 
 ### ⚙ 기술뭐죠 ⚙
 
-### 페이지 구성도
+### 📃 페이지 구성도 📃
 - [전체 페이지 구성도](https://github.com/boostcamp-2020/IssueTracker-30/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%84%B1%EB%8F%84)
