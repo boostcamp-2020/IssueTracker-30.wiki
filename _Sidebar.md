@@ -7,7 +7,7 @@
 ### 📢 그룹회고 📢
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
-
+- [3주차](https://github.com/boostcamp-2020/IssueTracker-30/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 ### 🎤 스크럼 현황 🎤
 - [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-30/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%98%84%ED%99%A9)
 
